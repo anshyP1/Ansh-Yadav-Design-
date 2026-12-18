@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invisible AIR · Ansh Yadav</title>
+<meta name="description" content="Invisible AIR, an air-quality data visualisation project for Malad Mindspace, Mumbai. By Ansh Yadav.">
+<meta name="theme-color" content="#5DC491">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" href="../index.html" aria-label="Ansh Yadav, home">ay</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="../work.html" class="is-active">Work</a>
+      <a href="../other.html">Other</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <header class="ph">
+    <div class="wrap-wide">
+      <a class="ph__back reveal" href="../work.html"><span aria-hidden="true">←</span> All work</a>
+      <div class="ph__top ph__top--start">
+        <div class="reveal">
+          <p class="ph__meta">2026 · Data Visualisation</p>
+          <h1 class="ph__title"><em>Invisible</em><br><strong>AIR</strong></h1>
+        </div>
+        <div class="reveal">
+          <p class="ph__lede">Malad Mindspace is a place I am personally familiar with. My home is nearby, and I have lived around the area and visited it several times. Over time, this connection made me curious about the environment I was surrounded by, particularly the air quality.</p>
+          <p class="ph__lede">Everyday activities such as construction, redevelopment, roadwork and traffic contribute to changing conditions in urban localities. I wanted to understand how these changes reflected in the air we breathe.</p>
+          <p class="ph__lede">This curiosity led me to explore historical AQI data from Malad Mindspace, looking at how air quality changes across years and seasons, along with the presence of PM2.5 and PM10.</p>
+          <p class="ph__lede">Invisible AIR began with my connection to this locality and a simple question: How can I make the invisible conditions around me visible and understandable?</p>
+          <ul class="ph__tags"><li>Data Visualisation</li><li>Environmental Data</li><li>UX Design</li></ul>
+          <div class="ph__actions">
+            <a class="btn btn-primary" href="../assets/pdf/invisible-air-case-study.pdf" target="_blank" rel="noopener">Know more <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-primary" href="https://anshyp1.github.io/invisible-air-prototype-2/" target="_blank" rel="noopener">View dashboard live <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap-wide">
+    <figure class="ph-cover ph-cover--heat reveal"><img src="../assets/img/projects/invisible-air/invisible-air-heatmap.png" alt="Street map of Malad with an air-pollution heatmap, densest in red along the north-west and fading to yellow southward"></figure>
+    <dl class="facts reveal"><div><dt>Year</dt><dd>2026</dd></div><div><dt>Category</dt><dd>Data Visualisation</dd></div><div><dt>Locality</dt><dd>Malad Mindspace, Mumbai</dd></div></dl>
+
+    <div class="gal">
+      <div class="gal__head reveal">
+        <div><p class="eyebrow">User demonstration</p><h2>Watch the episodes.</h2></div>
+        <div class="eps" role="tablist" aria-label="Episodes">
+          <button class="btn btn-primary" role="tab" aria-selected="true" data-ep="../assets/video/invisible-air-ep1.mp4">Episode 1</button>
+          <button class="btn btn-ghost" role="tab" aria-selected="false" data-ep="../assets/video/invisible-air-ep2.mp4">Episode 2</button>
+        </div>
+      </div>
+      <figure class="vid vid--wide reveal"><div class="frame"><video id="ep-player" src="../assets/video/invisible-air-ep1.mp4" controls playsinline preload="metadata"></video></div></figure>
+    </div>
+    <script>
+      (function(){
+        var tabs=[].slice.call(document.querySelectorAll('.eps [data-ep]')),v=document.getElementById('ep-player');
+        function show(i,play){
+          tabs.forEach(function(t,j){var on=j===i;t.setAttribute('aria-selected',on);t.className='btn '+(on?'btn-primary':'btn-ghost');});
+          if(v.getAttribute('src')!==tabs[i].dataset.ep){v.setAttribute('src',tabs[i].dataset.ep);v.load();}
+          if(play){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+        }
+        tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i,true);});});
+        v.addEventListener('ended',function(){var i=tabs.findIndex(function(t){return t.getAttribute('aria-selected')==='true';});if(i<tabs.length-1)show(i+1,true);});
+      })();
+    </script>
+
+  </div>
+
+  <section class="p-end">
+    <div class="wrap-wide p-end__grid">
+      <div class="reveal">
+        <p class="eyebrow">The full story</p>
+        <h2>Read the full case study.</h2>
+        <p>The research, data and visualisation process behind Invisible AIR.</p>
+        <div class="ph__actions">
+          <a class="btn btn-primary" href="../assets/pdf/invisible-air-case-study.pdf" target="_blank" rel="noopener">Know more <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-primary" href="https://anshyp1.github.io/invisible-air-prototype-2/" target="_blank" rel="noopener">View dashboard live <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="next reveal" href="mahindra-scorpio.html">
+        <div class="next__img"><img src="../assets/img/projects/scorpio/scorpio-cockpit.jpg" alt="" loading="lazy"></div>
+        <div class="next__body"><div><small>Next project</small><strong>Mahindra Scorpio</strong></div><span aria-hidden="true">→</span></div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__bar" style="margin-top:0">
+    <span>© <span id="year">2026</span> Ansh Yadav</span>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="mailto:anshyadavorg15@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ansh-yadav-10084629b" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
