@@ -1,4 +1,4 @@
-# Ansh Yadav — Portfolio
+# Ansh Yadav - Portfolio
 
 Personal portfolio of Ansh Yadav, interaction designer. It is a plain static website (HTML, CSS and a little JavaScript): no build step, no frameworks, no dependencies.
 
