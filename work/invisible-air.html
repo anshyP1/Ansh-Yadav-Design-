@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invisible AIR · Ansh Yadav</title>
+<meta name="description" content="Invisible AIR, an air-quality data visualisation project for Malad Mindspace, Mumbai. By Ansh Yadav.">
+<meta name="theme-color" content="#5DC491">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/img/logo/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/logo/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/img/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" href="../index.html" aria-label="Ansh Yadav, home">ay</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="../work.html" class="is-active">Work</a>
+      <a href="../other.html">Other</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <header class="ph">
+    <div class="wrap-wide">
+      <a class="ph__back reveal" href="../work.html"><span aria-hidden="true">←</span> All work</a>
+      <div class="ph__top ph__top--start">
+        <div class="reveal">
+          <p class="ph__meta">2026 · Data Visualisation</p>
+          <h1 class="ph__title"><em>Invisible</em><br><strong>AIR</strong></h1>
+        </div>
+        <div class="reveal">
+          <p class="ph__lede">Malad Mindspace is a place I am personally familiar with. My home is nearby, and I have lived around the area and visited it several times. Over time, this connection made me curious about the environment I was surrounded by, particularly <span class="t-problem">the air quality.</span></p>
+          <p class="ph__lede">Everyday activities such as <span class="t-problem">construction, redevelopment, roadwork and traffic</span> contribute to changing conditions in urban localities. I wanted to understand how these changes reflected in the air we breathe.</p>
+          <p class="ph__lede">This curiosity led me to explore historical AQI data from Malad Mindspace, looking at <span class="t-solution">how air quality changes across years and seasons</span>, along with the presence of <span class="t-solution">PM2.5 and PM10.</span></p>
+          <p class="ph__lede">Invisible AIR began with my connection to this locality and a simple question: <span class="t-problem">How can I make the invisible conditions around me visible and understandable?</span></p>
+          <ul class="ph__tags"><li>Data Visualisation</li><li>Environmental Data</li><li>UX Design</li></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap-wide">
+    <figure class="ph-cover ph-cover--heat reveal"><img src="../assets/img/projects/invisible-air/invisible-air-heatmap.png" alt="Street map of Malad with an air-pollution heatmap, densest in red along the north-west and fading to yellow southward"></figure>
+    <dl class="facts reveal"><div><dt>Year</dt><dd>2026</dd></div><div><dt>Category</dt><dd>Data Visualisation</dd></div><div><dt>Locality</dt><dd>Malad Mindspace, Mumbai</dd></div><div><dt>Tools</dt><dd>Figma, Miro, Claude Code, Excel</dd></div></dl>
+
+    <div class="gal">
+      <div class="gal__head reveal">
+        <div><p class="eyebrow">User demonstration</p><h2>Watch the episodes.</h2></div>
+        <div class="eps" role="tablist" aria-label="Episodes">
+          <button class="btn btn-primary" role="tab" aria-selected="true" data-ep="../assets/video/invisible-air-ep1.mp4">Episode 1</button>
+          <button class="btn btn-ghost" role="tab" aria-selected="false" data-ep="../assets/video/invisible-air-ep2.mp4">Episode 2</button>
+        </div>
+      </div>
+      <div class="ep-brief reveal" aria-live="polite">
+        <p class="ph__lede" data-brief><span class="ep-brief__line">It is <span class="t-problem">the time of the Diwali festival</span>.</span> <span class="ep-brief__line">A user is walking in the locality.</span></p>
+        <p class="ph__lede" data-brief hidden><span class="ep-brief__line">Malad Mindspace is where people used to come for physical activities.</span> <span class="ep-brief__line">Over the years, <span class="t-problem">the area has become busy</span>.</span></p>
+      </div>
+      <figure class="vid vid--wide reveal"><div class="frame"><video id="ep-player" src="../assets/video/invisible-air-ep1.mp4" controls playsinline preload="metadata"></video></div></figure>
+
+      <div class="sketches">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="hand" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence baseFrequency=".018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></svg>
+        <figure class="reveal"><svg viewBox="0 0 560 260" aria-hidden="true"><path d="M45 160 a70 70 0 0 1 140 0z" fill="var(--paper)" /><path d="M62 160 a53 53 0 0 1 106 0" fill="none" /><path d="M115 160 L140 118" fill="none" /><circle cx="115" cy="160" r="7" fill="var(--black)" /><text x="105" y="222" font-size="34" fill="var(--orange)" >?</text><path d="M244 136 C262 118 288 118 308 132" fill="none" /><path d="M294 118 L310 133 L291 142" fill="none" /><circle cx="481.0" cy="130.0" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="478.2" cy="145.7" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="470.2" cy="159.6" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="458.0" cy="169.8" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="443.0" cy="175.3" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="427.0" cy="175.3" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="412.0" cy="169.8" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="399.8" cy="159.6" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="391.8" cy="145.7" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="389.0" cy="130.0" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="391.8" cy="114.3" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="399.8" cy="100.4" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="412.0" cy="90.2" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="427.0" cy="84.7" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="443.0" cy="84.7" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="458.0" cy="90.2" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="470.2" cy="100.4" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="478.2" cy="114.3" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="509.0" cy="130.0" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="507.4" cy="145.4" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="502.6" cy="160.1" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="494.9" cy="173.5" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="484.5" cy="185.0" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="472.0" cy="194.1" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="457.9" cy="200.4" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="442.7" cy="203.6" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="427.3" cy="203.6" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="412.1" cy="200.4" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="398.0" cy="194.1" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="385.5" cy="185.0" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="375.1" cy="173.5" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="367.4" cy="160.1" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="362.6" cy="145.4" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="361.0" cy="130.0" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="362.6" cy="114.6" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="367.4" cy="99.9" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="375.1" cy="86.5" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="385.5" cy="75.0" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="398.0" cy="65.9" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="412.1" cy="59.6" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="427.3" cy="56.4" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="442.7" cy="56.4" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="457.9" cy="59.6" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="472.0" cy="65.9" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="484.5" cy="75.0" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="494.9" cy="86.5" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="502.6" cy="99.9" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="507.4" cy="114.6" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="537.0" cy="130.0" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="535.9" cy="145.2" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="532.5" cy="160.1" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="526.9" cy="174.3" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="519.3" cy="187.5" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="509.8" cy="199.4" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="498.6" cy="209.7" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="486.0" cy="218.3" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="472.3" cy="224.9" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="457.7" cy="229.4" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="442.6" cy="231.7" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="427.4" cy="231.7" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="412.3" cy="229.4" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="397.7" cy="224.9" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="384.0" cy="218.3" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="371.4" cy="209.7" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="360.2" cy="199.4" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="350.7" cy="187.5" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="343.1" cy="174.3" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="337.5" cy="160.1" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="334.1" cy="145.2" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="333.0" cy="130.0" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="334.1" cy="114.8" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="337.5" cy="99.9" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="343.1" cy="85.7" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="350.7" cy="72.5" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="360.2" cy="60.6" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="371.4" cy="50.3" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="384.0" cy="41.7" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="397.7" cy="35.1" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="412.3" cy="30.6" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="427.4" cy="28.3" r="6" fill="#50C850" stroke-width="1.5"/><circle cx="442.6" cy="28.3" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="457.7" cy="30.6" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="472.3" cy="35.1" r="6" fill="#ABEA74" stroke-width="1.5"/><circle cx="486.0" cy="41.7" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="498.6" cy="50.3" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="509.8" cy="60.6" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="519.3" cy="72.5" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="526.9" cy="85.7" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="532.5" cy="99.9" r="6" fill="#FFE020" stroke-width="1.5"/><circle cx="535.9" cy="114.8" r="6" fill="#FFE020" stroke-width="1.5"/></svg><figcaption>One live reading did not show broader pollution patterns. Many days across years do.</figcaption></figure>
+        <figure class="reveal"><svg viewBox="0 0 560 260" aria-hidden="true"><rect x="64" y="83" width="24" height="131" rx="4" fill="#FFE020" /><text x="76" y="238" font-size="15" fill="var(--black)" >J</text><rect x="101" y="98" width="24" height="116" rx="4" fill="#FFE020" /><text x="113" y="238" font-size="15" fill="var(--black)" >F</text><rect x="138" y="115" width="24" height="99" rx="4" fill="#ABEA74" /><text x="150" y="238" font-size="15" fill="var(--black)" >M</text><rect x="175" y="157" width="24" height="57" rx="4" fill="#ABEA74" /><text x="187" y="238" font-size="15" fill="var(--black)" >A</text><rect x="212" y="163" width="24" height="51" rx="4" fill="#50C850" /><text x="224" y="238" font-size="15" fill="var(--black)" >M</text><rect x="249" y="166" width="24" height="48" rx="4" fill="#50C850" /><text x="261" y="238" font-size="15" fill="var(--black)" >J</text><rect x="286" y="169" width="24" height="45" rx="4" fill="#50C850" /><text x="298" y="238" font-size="15" fill="var(--black)" >J</text><rect x="323" y="172" width="24" height="42" rx="4" fill="#50C850" /><text x="335" y="238" font-size="15" fill="var(--black)" >A</text><rect x="360" y="177" width="24" height="37" rx="4" fill="#50C850" /><text x="372" y="238" font-size="15" fill="var(--black)" >S</text><rect x="397" y="121" width="24" height="93" rx="4" fill="#ABEA74" /><text x="409" y="238" font-size="15" fill="var(--black)" >O</text><rect x="434" y="97" width="24" height="117" rx="4" fill="#FFE020" /><text x="446" y="238" font-size="15" fill="var(--black)" >N</text><rect x="471" y="100" width="24" height="114" rx="4" fill="#FFE020" /><text x="483" y="238" font-size="15" fill="var(--black)" >D</text><path d="M52 214 L510 214" fill="none" /><path d="M296 98 c-24 0 -24 -30 0 -30 c4 -28 46 -28 50 -4 c26 -2 26 34 2 34z" fill="var(--paper)" /><path d="M300 110 L294 124" fill="none" /><path d="M322 110 L316 124" fill="none" /><path d="M344 110 L338 124" fill="none" /><path d="M74.0 56.0 L102.0 56.0" fill="none" /><path d="M81.0 43.9 L95.0 68.1" fill="none" /><path d="M95.0 43.9 L81.0 68.1" fill="none" /><path d="M488.0 70.0 L512.0 70.0" fill="none" /><path d="M494.0 59.6 L506.0 80.4" fill="none" /><path d="M506.0 59.6 L494.0 80.4" fill="none" /></svg><figcaption>Air is cleanest in the monsoon and worst in winter, so the data can be compared across seasons.</figcaption></figure>
+        <figure class="reveal"><svg viewBox="0 0 560 260" aria-hidden="true"><rect x="50" y="48" width="130" height="164" rx="6" fill="var(--paper)" transform="rotate(-4 115 130)"/><text x="66" y="82" font-size="15" fill="var(--black)" >41</text><text x="93" y="82" font-size="15" fill="var(--black)" >49</text><text x="120" y="82" font-size="15" fill="var(--black)" >24</text><text x="147" y="82" font-size="15" fill="var(--black)" >61</text><text x="66" y="110" font-size="15" fill="var(--black)" >72</text><text x="93" y="110" font-size="15" fill="var(--black)" >30</text><text x="120" y="110" font-size="15" fill="var(--black)" >22</text><text x="147" y="110" font-size="15" fill="var(--black)" >19</text><text x="66" y="138" font-size="15" fill="var(--black)" >13</text><text x="93" y="138" font-size="15" fill="var(--black)" >62</text><text x="120" y="138" font-size="15" fill="var(--black)" >81</text><text x="147" y="138" font-size="15" fill="var(--black)" >48</text><text x="66" y="166" font-size="15" fill="var(--black)" >18</text><text x="93" y="166" font-size="15" fill="var(--black)" >39</text><text x="120" y="166" font-size="15" fill="var(--black)" >77</text><text x="147" y="166" font-size="15" fill="var(--black)" >79</text><text x="66" y="194" font-size="15" fill="var(--black)" >57</text><text x="93" y="194" font-size="15" fill="var(--black)" >46</text><text x="120" y="194" font-size="15" fill="var(--black)" >33</text><text x="147" y="194" font-size="15" fill="var(--black)" >24</text><text x="188" y="70" font-size="34" fill="var(--orange)" >?</text><path d="M244 136 C262 118 288 118 308 132" fill="none" /><path d="M294 118 L310 133 L291 142" fill="none" /><circle cx="355" cy="92" r="30" fill="#50C850" /><g transform="translate(355 92)"><circle cx="-9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><circle cx="9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><path d="M-11 3 q11 14 22 0" fill="none" stroke="var(--black)"/></g><circle cx="433" cy="92" r="30" fill="#ABEA74" /><g transform="translate(433 92)"><circle cx="-9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><circle cx="9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><path d="M-11 6 q11 9 22 0" fill="none" stroke="var(--black)"/></g><circle cx="511" cy="92" r="30" fill="#FFE020" /><g transform="translate(511 92)"><circle cx="-9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><circle cx="9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><path d="M-11 8 q11 3 22 0" fill="none" stroke="var(--black)"/></g><circle cx="355" cy="172" r="30" fill="#FF9620" /><g transform="translate(355 172)"><circle cx="-9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><circle cx="9" cy="-5" r="2.6" fill="var(--black)" stroke="none"/><path d="M-11 12 q11 -3 22 0" fill="none" stroke="var(--black)"/></g><circle cx="433" cy="172" r="30" fill="#DC3232" /><g transform="translate(433 172)"><circle cx="-9" cy="-5" r="2.6" fill="var(--paper)" stroke="none"/><circle cx="9" cy="-5" r="2.6" fill="var(--paper)" stroke="none"/><path d="M-11 14 q11 -9 22 0" fill="none" stroke="var(--paper)"/></g><circle cx="511" cy="172" r="30" fill="#8A0000" /><g transform="translate(511 172)"><circle cx="-9" cy="-5" r="2.6" fill="var(--paper)" stroke="none"/><circle cx="9" cy="-5" r="2.6" fill="var(--paper)" stroke="none"/><path d="M-11 17 q11 -14 22 0" fill="none" stroke="var(--paper)"/></g></svg><figcaption>Complex environmental data becomes six colours, from Good to Worst.</figcaption></figure>
+        <figure class="reveal"><svg viewBox="0 0 560 260" aria-hidden="true"><path d="M52 160 c-34 0 -34 -44 0 -46 c4 -44 70 -46 80 -8 c38 -6 42 54 4 54z" fill="var(--paper)" /><circle cx="84" cy="126" r="3" fill="var(--black)" stroke="none"/><circle cx="110" cy="126" r="3" fill="var(--black)" stroke="none"/><circle cx="128" cy="142" r="6" fill="var(--black)" stroke="none"/><g class="gust" style="--d:6s"><path d="M210 50 L240 50" fill="none" stroke-width="2" opacity=".45"/><circle cx="252" cy="50" r="10" fill="#50C850" /></g><g class="gust" style="--d:4.6s"><path d="M210 90 L280 90" fill="none" stroke-width="2" opacity=".45"/><circle cx="292" cy="90" r="10" fill="#ABEA74" /></g><g class="gust" style="--d:3.4s"><path d="M210 130 L325 130" fill="none" stroke-width="2" opacity=".45"/><circle cx="337" cy="130" r="10" fill="#FFE020" /></g><g class="gust" style="--d:2.5s"><path d="M210 170 L375 170" fill="none" stroke-width="2" opacity=".45"/><circle cx="387" cy="170" r="10" fill="#50C850" /></g><g class="gust" style="--d:1.8s"><path d="M210 210 L425 210" fill="none" stroke-width="2" opacity=".45"/><circle cx="437" cy="210" r="10" fill="#FFE020" /></g></svg><figcaption>Each particle is one day, moving at the wind speed recorded that day.</figcaption></figure>
+      </div>
+      <p class="closing reveal">Air is like a diary nobody reads. Invisible AIR opens it, one day at a time.</p>
+      <div class="ph__actions reveal">
+        <a class="btn btn-primary" href="../assets/pdf/invisible-air-case-study.pdf" target="_blank" rel="noopener">Know more <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-primary" href="https://anshyp1.github.io/invisible-air-prototype-2/" target="_blank" rel="noopener">View dashboard live <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <script>
+      (function(){
+        var tabs=[].slice.call(document.querySelectorAll('.eps [data-ep]')),v=document.getElementById('ep-player'),briefs=[].slice.call(document.querySelectorAll('[data-brief]'));
+        function show(i,play){
+          tabs.forEach(function(t,j){var on=j===i;t.setAttribute('aria-selected',on);t.className='btn '+(on?'btn-primary':'btn-ghost');});
+          briefs.forEach(function(b,j){b.hidden=j!==i;});
+          if(v.getAttribute('src')!==tabs[i].dataset.ep){v.setAttribute('src',tabs[i].dataset.ep);v.load();}
+          if(play){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+        }
+        tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i,true);});});
+        v.addEventListener('ended',function(){var i=tabs.findIndex(function(t){return t.getAttribute('aria-selected')==='true';});if(i<tabs.length-1)show(i+1,true);});
+      })();
+    </script>
+
+  </div>
+
+  <section class="p-end">
+    <div class="wrap-wide p-end__grid">
+      <div class="reveal">
+        <p class="eyebrow">The full story</p>
+        <h2>Read the full case study.</h2>
+        <p>The research, data and visualisation process behind Invisible AIR.</p>
+        <div class="ph__actions">
+          <a class="btn btn-primary" href="../assets/pdf/invisible-air-case-study.pdf" target="_blank" rel="noopener">Know more <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-primary" href="https://anshyp1.github.io/invisible-air-prototype-2/" target="_blank" rel="noopener">View dashboard live <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="next reveal" href="mahindra-scorpio.html">
+        <div class="next__img"><img src="../assets/img/projects/scorpio/scorpio-cockpit.jpg" alt="" loading="lazy"></div>
+        <div class="next__body"><div><small>Next project</small><strong>Mahindra Scorpio</strong></div><span aria-hidden="true">→</span></div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__bar" style="margin-top:0">
+    <span>© <span id="year">2026</span> Ansh Yadav</span>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="mailto:anshyadavorg15@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ansh-yadav-10084629b" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
